@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Conflictos sociales en Amazonas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;600&display=swap">
+<style>
+* { box-sizing:border-box; margin:0; }
+body { background:#555; width:1920px; }
+section { position:relative; width:1920px; height:1080px; overflow:hidden; margin-bottom:24px; break-after:page; }
+table { border-collapse:collapse; width:100%; }
+th, td { padding:.35em .6em; border-bottom:1px solid #B9B2A6; text-align:left; line-height:1.4; }
+ol { font-size:32px; line-height:1.4; padding-left:1.5em; }
+@media print { section { margin-bottom:0; } body { background:none; } }
+section { background:#F7F5F0; color:#14233B; font-family:'Inter', Arial, sans-serif; padding:128px 128px 160px; display:flex; flex-direction:column; gap:48px; }
+h1, h2, h3, .big, .code { font-family:'Space Grotesk', Arial, sans-serif; }
+h1 { font-size:96px; line-height:1.1; font-weight:700; }
+h2 { font-size:64px; line-height:1.1; font-weight:700; }
+h3 { font-size:32px; line-height:1.3; font-weight:600; }
+p { font-size:32px; line-height:1.4; }
+.cover { background:#14233B; color:#F7F5F0; justify-content:center; }
+.kicker { font-size:32px; font-weight:600; color:#F0A35E; }
+.sub { color:#C9D3E3; }
+.foot { position:absolute; left:128px; bottom:64px; width:1664px; font-size:24px; line-height:1.4; color:#4A5568; }
+.cover .foot { color:#C9D3E3; }
+table { font-size:32px; color:#14233B; }
+.cards { display:flex; gap:32px; }
+.card { flex:1; display:flex; flex-direction:column; gap:16px; background:#E9E4DA; border-radius:16px; padding:40px; }
+.big { font-size:96px; line-height:1.1; font-weight:700; color:#A8480A; }
+.code { font-size:32px; line-height:1.4; font-weight:600; }
+.bad { color:#A8480A; }
+.good { color:#1F4E9A; }
+
+</style>
+</head>
+<body>
+<section id="pregunta" class="cover" data-transition="fade">
+<p class="kicker">La pregunta</p>
+<h1>¿Cuántos conflictos sociales registra la Defensoría del Pueblo en Amazonas y aparecen noticias o anuncios sobre ellos en una muestra de radios de la región?</h1>
+<p class="foot">Fuentes: 5 reportes mensuales de la Defensoría (setiembre 2025 a mayo 2026) y 2 radios grabadas el 30/11/2026</p>
+</section>
+<section id="tabla" data-transition="fade">
+<h2>Conflictos sociales según la Defensoría</h2>
+<table>
+<tr><th style="width:25%">Mes</th><th style="width:19%;text-align:right">Perú: total</th><th style="width:22%;text-align:right">Amazonas: total</th><th style="width:17%;text-align:right">Activos</th><th style="width:17%;text-align:right">Latentes</th></tr>
+<tr><td>Setiembre 2025</td><td style="text-align:right">199</td><td style="text-align:right">3</td><td style="text-align:right">3</td><td style="text-align:right">0</td></tr>
+<tr><td>Diciembre 2025</td><td style="text-align:right">204</td><td style="text-align:right">6</td><td style="text-align:right">6</td><td style="text-align:right">0</td></tr>
+<tr><td>Febrero 2026</td><td style="text-align:right">192</td><td style="text-align:right">6</td><td style="text-align:right">5</td><td style="text-align:right">1</td></tr>
+<tr><td>Abril 2026</td><td style="text-align:right">190</td><td style="text-align:right">6</td><td style="text-align:right">5</td><td style="text-align:right">1</td></tr>
+<tr><td>Mayo 2026</td><td style="text-align:right">195</td><td style="text-align:right">6</td><td style="text-align:right">3</td><td style="text-align:right">3</td></tr>
+</table>
+<p>Activos y latentes corresponden a Amazonas. Los meses no son consecutivos.</p>
+<p class="foot">Fuente: datos/defensoria.csv (Cuadro N.° 3 de los reportes 259, 262, 264, 266 y 267)</p>
+</section>
+<section id="hallazgo" data-transition="fade">
+<h2>Hallazgo: más conflictos en el registro, ninguna noticia en la muestra</h2>
+<div class="cards">
+<div class="card">
+<p class="big">3 → 6</p>
+<h3>Conflictos en Amazonas</h3>
+<p>De setiembre a diciembre de 2025. También hay 6 en febrero, abril y mayo de 2026; en mayo, 3 de ellos latentes.</p>
+</div>
+<div class="card">
+<p class="big">0</p>
+<h3>Noticias identificadas</h3>
+<p>En 5 minutos de cada una de 2 radios, la tabla registra 1 sola fila: un anuncio de un salón de estética (Radio Doble R 96.3, minuto 03:52).</p>
+</div>
+</div>
+<p>No demuestra que las radios no informen: la muestra es mínima, nocturna y posterior a los reportes.</p>
+<p class="foot">Fuente: datos/defensoria.csv y datos/radios.csv. Clasificación hecha sobre transcripciones, sin escuchar los audios.</p>
+</section>
+<section id="error">
+<h2>Un error al verificar: un guion leído como “1”</h2>
+<p>Reporte de abril de 2026, cuadro 21, fila “Providencia”, columna de muertos civiles.</p>
+<div class="cards">
+<div class="card">
+<h3 class="bad">Lectura inicial (errónea)</h3>
+<p class="code">Total 1 · Civiles 1 · PNP/FFAA 1</p>
+</div>
+<div class="card">
+<h3 class="good">Escaneo y lectura corregida</h3>
+<p class="code">Total 1 · Civiles − · PNP/FFAA 1</p>
+</div>
+</div>
+<h3>Cómo se detectó</h3>
+<ol>
+<li>Un programa sumó las filas de cada cuadro y marcó este: la fila “Providencia” tenía celdas vacías.</li>
+<li>Se amplió el escaneo: donde la lectura decía “1” había un guion.</li>
+<li>Con la fila TOTAL se confirmó: muertos civiles marca “−”.</li>
+</ol>
+<p class="foot">Corrección: el programa revisa en la imagen los “1” sueltos y los cambia por guion si el trazo es horizontal.</p>
+</section>
+<script>
+function ajustar() { document.body.style.zoom = window.innerWidth / 1920; }
+addEventListener('resize', ajustar); ajustar();
+</script>
+</body>
+</html>

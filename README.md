@@ -7,6 +7,10 @@ noticias o anuncios sobre ellos en una muestra de radios de la región?
 
 El resultado está en [informe/informe.docx](informe/informe.docx).
 
+La presentación de 4 diapositivas está en [presentacion/presentacion.html](presentacion/presentacion.html).
+Para verla, descarga el archivo y ábrelo en un navegador (GitHub solo muestra su código). La versión
+en [Claude](https://claude.ai/artifact/NDvGVT8Wtouc1uR9MKd3fe) es privada: solo se abre si se comparte el acceso.
+
 ## Qué hice
 
 1. Leí con PaddleOCR 10 reportes escaneados (50 páginas). Un programa endereza cada página y usa
