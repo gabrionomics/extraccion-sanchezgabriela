@@ -1,0 +1,22 @@
+# PDFs
+*.[Pp][Dd][Ff]
+
+# Audios
+*.[Mm][Pp]3
+*.[Ww][Aa][Vv]
+*.[Mm]4[Aa]
+*.[Aa][Aa][Cc]
+*.[Oo][Gg][Gg]
+*.[Oo][Pp][Uu][Ss]
+*.[Ff][Ll][Aa][Cc]
+*.[Ww][Mm][Aa]
+*.[Aa][Ii][Ff][Ff]
+
+# Entorno de Python
+.venv/
+venv/
+env/
+ENV/
+.env
+__pycache__/
+*.py[cod]
